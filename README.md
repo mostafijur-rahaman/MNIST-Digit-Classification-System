@@ -1,4 +1,4 @@
-```markdown
+
 # 🧠 Digit Classification Project (MNIST)
 
 A beginner-friendly machine learning project that recognizes handwritten digits (0–9) using a trained deep learning model and a simple web interface.
